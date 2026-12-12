@@ -1,7 +1,7 @@
 {
   "v2": {
-    "upcoming_event": "UFC Fight Night: Prochazka vs. Stirling",
-    "upcoming_date": "2026-11-21",
+    "upcoming_event": "UFC 335: Oliveira vs. Lopes",
+    "upcoming_date": "2026-12-12",
     "recent_event": "UFC Fight Night: Adesanya vs. Kopylov",
     "recent_date": "2026-12-05",
     "data_base_url": "https://raw.githubusercontent.com/zwinship/OctaStats_UFC_Model_V2/main",
@@ -398,5 +398,5 @@
       }
     }
   },
-  "last_updated": "2026-12-06T19:55:01.641880"
+  "last_updated": "2026-12-12T04:41:12.462005"
 }
