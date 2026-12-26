@@ -5,11 +5,416 @@
     "recent_event": "UFC 335: Oliveira vs. Lopes",
     "recent_date": "2026-12-12",
     "data_base_url": "https://raw.githubusercontent.com/zwinship/OctaStats_UFC_Model_V2/main",
-    "stats": {}
+    "stats": {
+      "analysis_date": "2026-12-20T16:53:25.479043",
+      "overall_performance": {
+        "total_bets": 124,
+        "total_wins": 56,
+        "total_losses": 67,
+        "win_rate_pct": 45.53,
+        "units_staked": 334.81,
+        "units_returned": 343.36,
+        "net_units": 8.55,
+        "rtp_pct": 102.55,
+        "avg_odds": 56.1
+      },
+      "basic_statistics": {
+        "count": 124,
+        "mean": 1.0170249999999998,
+        "median": 0.0,
+        "std": 1.3554602253628287,
+        "min": 0.0,
+        "max": 6.25,
+        "range": 6.25,
+        "iqr": 1.673625
+      },
+      "t_test": {
+        "null_hypothesis_value": 0.96,
+        "t_statistic": 0.468478169774982,
+        "p_value_one_sided": 0.3201359239369337,
+        "conclusion": "Fail to reject H0",
+        "vs_strict_breakeven": {
+          "null_hypothesis_value": 1.0,
+          "t_statistic": 0.13986568768818963,
+          "p_value_one_sided": 0.4444974412523088,
+          "conclusion": "Fail to reject H0"
+        }
+      },
+      "monthly_performance": [
+        {
+          "month": "2026-03",
+          "bets": 9,
+          "wins": 5,
+          "units_staked": 24.02,
+          "units_returned": 22.0735,
+          "win_rate": 55.56,
+          "net_units": -1.947,
+          "rtp": 91.9
+        },
+        {
+          "month": "2026-04",
+          "bets": 12,
+          "wins": 8,
+          "units_staked": 31.220000000000002,
+          "units_returned": 57.2832,
+          "win_rate": 66.67,
+          "net_units": 26.063,
+          "rtp": 183.48
+        },
+        {
+          "month": "2026-05",
+          "bets": 15,
+          "wins": 6,
+          "units_staked": 39.42,
+          "units_returned": 39.9979,
+          "win_rate": 40.0,
+          "net_units": 0.578,
+          "rtp": 101.47
+        },
+        {
+          "month": "2026-06",
+          "bets": 21,
+          "wins": 6,
+          "units_staked": 56.2,
+          "units_returned": 52.0826,
+          "win_rate": 28.57,
+          "net_units": -4.117,
+          "rtp": 92.67
+        },
+        {
+          "month": "2026-07",
+          "bets": 10,
+          "wins": 1,
+          "units_staked": 26.45,
+          "units_returned": 4.05,
+          "win_rate": 10.0,
+          "net_units": -22.4,
+          "rtp": 15.31
+        },
+        {
+          "month": "2026-08",
+          "bets": 7,
+          "wins": 3,
+          "units_staked": 18.68,
+          "units_returned": 15.6024,
+          "win_rate": 42.86,
+          "net_units": -3.078,
+          "rtp": 83.52
+        },
+        {
+          "month": "2026-09",
+          "bets": 10,
+          "wins": 2,
+          "units_staked": 26.06,
+          "units_returned": 5.5847999999999995,
+          "win_rate": 20.0,
+          "net_units": -20.475,
+          "rtp": 21.43
+        },
+        {
+          "month": "2026-10",
+          "bets": 16,
+          "wins": 9,
+          "units_staked": 43.169999999999995,
+          "units_returned": 62.308,
+          "win_rate": 56.25,
+          "net_units": 19.138,
+          "rtp": 144.33
+        },
+        {
+          "month": "2026-11",
+          "bets": 18,
+          "wins": 14,
+          "units_staked": 51.800000000000004,
+          "units_returned": 68.53540000000001,
+          "win_rate": 77.78,
+          "net_units": 16.735,
+          "rtp": 132.31
+        },
+        {
+          "month": "2026-12",
+          "bets": 6,
+          "wins": 2,
+          "units_staked": 17.790000000000003,
+          "units_returned": 15.8454,
+          "win_rate": 33.33,
+          "net_units": -1.945,
+          "rtp": 89.07
+        }
+      ],
+      "calibration": [
+        {
+          "prob_bucket": "30-40%",
+          "count": 11,
+          "actual_wins": 3,
+          "avg_predicted": 0.3598,
+          "actual_win_rate": 0.2727,
+          "calibration_err": 0.0871
+        },
+        {
+          "prob_bucket": "40-50%",
+          "count": 42,
+          "actual_wins": 12,
+          "avg_predicted": 0.4511,
+          "actual_win_rate": 0.2857,
+          "calibration_err": 0.1654
+        },
+        {
+          "prob_bucket": "50-60%",
+          "count": 30,
+          "actual_wins": 10,
+          "avg_predicted": 0.5453,
+          "actual_win_rate": 0.3333,
+          "calibration_err": 0.212
+        },
+        {
+          "prob_bucket": "60-70%",
+          "count": 17,
+          "actual_wins": 12,
+          "avg_predicted": 0.6389,
+          "actual_win_rate": 0.7059,
+          "calibration_err": 0.067
+        },
+        {
+          "prob_bucket": "70-80%",
+          "count": 16,
+          "actual_wins": 13,
+          "avg_predicted": 0.749,
+          "actual_win_rate": 0.8125,
+          "calibration_err": 0.0635
+        },
+        {
+          "prob_bucket": "80%+",
+          "count": 8,
+          "actual_wins": 6,
+          "avg_predicted": 0.8467,
+          "actual_win_rate": 0.75,
+          "calibration_err": 0.0967
+        }
+      ],
+      "style_analysis": {
+        "style_distribution": {
+          "BJJ": 32,
+          "Mixed": 28,
+          "Striker": 27,
+          "Wrestler": 22,
+          "Sniper": 9,
+          "Muay_Thai": 6
+        },
+        "predicted_shift_count": 7
+      },
+      "bet_size_distribution": {
+        "mean_units": 2.7,
+        "max_units": 4.32,
+        "min_units": 2.5,
+        "units_by_bucket": {
+          "0-1": 0,
+          "1-2": 0,
+          "2-3": 114,
+          "3-4": 7,
+          "4-5": 3
+        }
+      },
+      "prop_performance": {
+        "total_props": 126,
+        "total_wins": 19,
+        "total_losses": 107,
+        "win_rate_pct": 15.08,
+        "units_staked": 211.34,
+        "units_returned": 205.31,
+        "net_units": -6.03,
+        "rtp_pct": 97.14,
+        "by_type": [
+          {
+            "prop_type": "fight_goes_distance",
+            "count": 26,
+            "wins": 6.0,
+            "staked": 42.18,
+            "returned": 37.4443,
+            "win_rate": 23.1,
+            "net": -4.736
+          },
+          {
+            "prop_type": "fight_inside_distance",
+            "count": 9,
+            "wins": 1.0,
+            "staked": 14.31,
+            "returned": 5.9618,
+            "win_rate": 11.1,
+            "net": -8.348
+          },
+          {
+            "prop_type": "fighter_a_dec",
+            "count": 25,
+            "wins": 1.0,
+            "staked": 42.7,
+            "returned": 13.6,
+            "win_rate": 4.0,
+            "net": -29.1
+          },
+          {
+            "prop_type": "fighter_a_ko",
+            "count": 12,
+            "wins": 1.0,
+            "staked": 20.45,
+            "returned": 11.6865,
+            "win_rate": 8.3,
+            "net": -8.763
+          },
+          {
+            "prop_type": "fighter_b_dec",
+            "count": 43,
+            "wins": 10.0,
+            "staked": 73.05,
+            "returned": 136.613,
+            "win_rate": 23.3,
+            "net": 63.563
+          },
+          {
+            "prop_type": "fighter_b_ko",
+            "count": 11,
+            "wins": 0.0,
+            "staked": 18.65,
+            "returned": 0.0,
+            "win_rate": 0.0,
+            "net": -18.65
+          }
+        ]
+      }
+    }
   },
   "v1": {
     "data_base_url": "https://raw.githubusercontent.com/zwinship/UFC_Model/main",
-    "stats": {}
+    "stats": {
+      "analysis_date": "2026-12-20T16:53:33.205389",
+      "model": "V1",
+      "t_test": {
+        "null_hypothesis_value": 0.96,
+        "t_statistic": 0.9784316206189001,
+        "p_value_one_sided": 0.16440718543202784,
+        "conclusion": "Fail to reject H0"
+      },
+      "overall_performance": {
+        "total_bets": 249,
+        "total_wins": 128,
+        "total_losses": 119,
+        "win_rate_pct": 51.82,
+        "units_staked": 434.0,
+        "net_units": 37.26028453387836,
+        "rtp_pct": 108.59
+      },
+      "basic_statistics": {
+        "count": 249,
+        "mean": 1.0337428015012529,
+        "median": 1.1219512195121952,
+        "std": 1.1892929006388526,
+        "min": 0.0,
+        "max": 6.25,
+        "range": 6.25,
+        "iqr": 1.7575757575757576
+      },
+      "monthly_performance": [
+        {
+          "month": "2026-03",
+          "n_bets": 11,
+          "wins": 2,
+          "net_units": -14.594949494949496,
+          "units_staked": 26.0,
+          "win_rate": 0.18181818181818182
+        },
+        {
+          "month": "2026-04",
+          "n_bets": 17,
+          "wins": 11,
+          "net_units": 33.50900192996967,
+          "units_staked": 34.0,
+          "win_rate": 0.6470588235294118
+        },
+        {
+          "month": "2026-05",
+          "n_bets": 8,
+          "wins": 4,
+          "net_units": 9.39,
+          "units_staked": 18.0,
+          "win_rate": 0.5
+        },
+        {
+          "month": "2026-10",
+          "n_bets": 14,
+          "wins": 9,
+          "net_units": 3.39706380117594,
+          "units_staked": 30.0,
+          "win_rate": 0.6428571428571429
+        },
+        {
+          "month": "2026-11",
+          "n_bets": 18,
+          "wins": 7,
+          "net_units": -8.489006727263783,
+          "units_staked": 41.0,
+          "win_rate": 0.3888888888888889
+        },
+        {
+          "month": "2026-12",
+          "n_bets": 5,
+          "wins": 3,
+          "net_units": 8.56,
+          "units_staked": 12.0,
+          "win_rate": 0.6
+        }
+      ],
+      "calibration": [
+        {
+          "prob_bucket": 0.3,
+          "n": 4,
+          "avg_predicted": 0.37432499999999996,
+          "actual_win_rate": 0.25
+        },
+        {
+          "prob_bucket": 0.4,
+          "n": 11,
+          "avg_predicted": 0.4670454545454545,
+          "actual_win_rate": 0.18181818181818182
+        },
+        {
+          "prob_bucket": 0.5,
+          "n": 16,
+          "avg_predicted": 0.5543625,
+          "actual_win_rate": 0.5625
+        },
+        {
+          "prob_bucket": 0.6,
+          "n": 13,
+          "avg_predicted": 0.6511384615384616,
+          "actual_win_rate": 0.6153846153846154
+        },
+        {
+          "prob_bucket": 0.7,
+          "n": 11,
+          "avg_predicted": 0.7338,
+          "actual_win_rate": 0.6363636363636364
+        },
+        {
+          "prob_bucket": 0.8,
+          "n": 4,
+          "avg_predicted": 0.8706,
+          "actual_win_rate": 0.5
+        },
+        {
+          "prob_bucket": 0.9,
+          "n": 14,
+          "avg_predicted": 0.9726785714285715,
+          "actual_win_rate": 0.5
+        }
+      ],
+      "bet_size_distribution": {
+        "units_by_bucket": {
+          "1": 128,
+          "2": 57,
+          "3": 64
+        }
+      }
+    }
   },
   "last_updated": "2026-12-14T03:21:28.536543"
 }
